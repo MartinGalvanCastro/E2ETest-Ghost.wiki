@@ -2,7 +2,7 @@
 | ID | Funcionalidad |
 |----|---------------|
 | FU001   |  Iniciar Sesion como Admin  |
-|    |               |
+| FU002   |  Crear un Post             |
 
 
 # Escenarios
