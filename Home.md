@@ -1,14 +1,10 @@
-# Funcionalidades Desarolladas
-| ID | Funcionalidad |
-|----|---------------|
-| FU001   |  Iniciar Sesion como Admin  |
-| FU002   |  Crear un Post             |
-
-
 # Escenarios
 
-| ID | ID Funcionalidad| Escenario |
-|----|---------------|---------|
-| ES001   | FU001 | Inicio de sesion con correo incorrecto  |
-| ES002   | FU001 | Inicio de sesion con contraseña incorrecta  |
-| ES003   | FU001 | Inicio de sesion correcto  |
+| ID | Escenario |
+|----|---------------|
+| ES001  | Inicio Sesion - Cambiar Tema - Crear Post - Visualizar Contenido  |
+| ES002  | Inicio Sesion - Cambiar Tema - Crear Page - Visualizar Contenido  |
+| ES003  | Inicio Sesion - Crear Etiqueta - Crear Post - Visualizar Contenido |
+| ES004  | Inicio Sesion - Crear Etiqueta - Crear Page - Visualizar Contenido |
+| ES005  | Inicio Sesion - Programar un post - Validar que se programe correctamente |
+| ES006  | Inicio Sesion - Programar una page - Validar que se programe correctamente |
