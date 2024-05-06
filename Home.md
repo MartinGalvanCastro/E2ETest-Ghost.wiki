@@ -18,7 +18,7 @@
 | ES014 | Inicio sesión - Invitar nuevo personal- visualizar personal administrador
 | ES015 |Inicio sesión - ingreso la información de redes sociales- visualizar que las redes sociales esten bien configuradas
 | ES016 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
-| ES017 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
-| ES018 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
-| ES019 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
-| ES020 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES017 |  Iniciar sesión, crea un miembro, crea un contenido, cambia el acceso del contenido a solo miembros, valida que el contenido es solo para miembros
+| ES018 |  Iniciar sesión, crear un miembro, editar miembro, validar cambio en miembro
+| ES019 |  Iniciar sesión, crear un miembro, eliminar miembro, validar que el miembro fue eliminado
+| ES020 |  Inicar sesion, crear miembro, cambiar valor del newsletter, validar que se actualizo correctamente
