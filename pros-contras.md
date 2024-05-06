@@ -1,5 +1,6 @@
 # Pros Kraken:
 * **Soporte para diferentes navegadores:** Puppeteer admite la automatización de pruebas en varios navegadores, lo que permite probar la compatibilidad multi-navegador de las aplicaciones web.
+* **Simplicidad:** Kraken proporciona una sintaxis simple y legible para escribir pruebas, lo que facilita la comprensión y la colaboración entre equipos de desarrollo y QA.
 
 # Contras Kraken: 
 * **Curva de aprendizaje:** Aunque Kraken proporciona una sintaxis simple, puede haber una curva de aprendizaje elevada para aquellos que no están familiarizados con Cucumber o Puppeteer.
