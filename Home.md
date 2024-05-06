@@ -18,3 +18,7 @@
 | ES014 | Inicio sesión - Invitar nuevo personal- visualizar personal administrador
 | ES015 |Inicio sesión - ingreso la información de redes sociales- visualizar que las redes sociales esten bien configuradas
 | ES016 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES017 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES018 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES019 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES020 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
