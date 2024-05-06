@@ -2,14 +2,19 @@
 
 | ID | Escenario |
 |----|---------------|
-| ES001  | Inicio Sesion - Cambiar Tema - Crear Post - Visualizar Contenido  |
-| ES002  | Inicio Sesion - Cambiar Tema - Crear Page - Visualizar Contenido  |
-| ES003  | Inicio Sesion - Crear Etiqueta - Crear Post - Visualizar Contenido |
-| ES004  | Inicio Sesion - Crear Etiqueta - Crear Page - Visualizar Contenido |
-| ES005  | Inicio Sesion - Programar un post - Validar que se programe correctamente |
-| ES006  | Inicio Sesion - Programar una page - Validar que se programe correctamente |
+| ES001  | Inicio sesión - Cambiar Tema - Crear Post - Visualizar Contenido  |
+| ES002  | Inicio sesión - Cambiar Tema - Crear Page - Visualizar Contenido  |
+| ES003  | Inicio sesión - Crear Etiqueta - Crear Post - Visualizar Contenido |
+| ES004  | Inicio sesión - Crear Etiqueta - Crear Page - Visualizar Contenido |
+| ES005  | Inicio sesión - Programar un post - Validar que se programe correctamente |
+| ES006  | Inicio sesión - Programar una page - Validar que se programe correctamente |
 | ES007 | Iniciar sesión - crear post - crear etiqueta - asignar etiqueta a post - validar post con etiqueta en admin
 | ES008 | Iniciar sesión - modificar post - validar asignación de etiqueta a post - validar post con etiqueta modificada en admin
 | ES009 | Iniciar sesión - borrar post - validar eliminación de post en admin
 | ES010 | Iniciar sesión - crear post - crear etiqueta - asignar etiqueta a post - validar publicación de post con etiqueta como usuario lector de post
 | ES011 | Iniciar sesión - crear post - modificar post - validar post con etiqueta como usuario lector de post
+| ES012 | Iniciar sesión - crear metadata para google - validar que la etiqueta esté bien creada
+| ES013 | Inicio sesión - hacer un sitio privado - visualizar sitio con contraseña
+| ES014 | Inicio sesión - Invitar nuevo personal- visualizar personal administrador
+| ES015 |Inicio sesión - ingreso la información de redes sociales- visualizar que las redes sociales esten bien configuradas
+| ES016 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
