@@ -1,13 +1,13 @@
 # Escenarios
 
-| ID | Escenario |
-|----|---------------|
-| ES001  | Inicio sesión - Cambiar Tema - Crear Post - Visualizar Contenido  |
-| ES002  | Inicio sesión - Cambiar Tema - Crear Page - Visualizar Contenido  |
-| ES003  | Inicio sesión - Crear Etiqueta - Crear Post - Visualizar Contenido |
-| ES004  | Inicio sesión - Crear Etiqueta - Crear Page - Visualizar Contenido |
-| ES005  | Inicio sesión - Programar un post - Validar que se programe correctamente |
-| ES006  | Inicio sesión - Programar una page - Validar que se programe correctamente |
+| ID | Escenario | Descripcion | Autor |
+|----|---------------| ---| ---| 
+| ES001  | Inicio sesión - Cambiar Tema - Crear Post - Visualizar Contenido  | Un usuario administrador hace login, cambia el tema de su interfaz grafica, despues crea un post y finalmente verifica que el post se pueda ver en su sitio web| @MartinGalvanCastro |
+| ES002  | Inicio sesión - Cambiar Tema - Crear Page - Visualizar Contenido  | Un usuario administrador hace login, cambia el tema de su interfaz grafica, despues crea una pagina y finalmente verifica que la pagina se pueda ver en su sitio web| @MartinGalvanCastro |
+| ES003  | Inicio sesión - Crear Etiqueta - Crear Post - Visualizar Contenido | Un usuario administrador hace login, crea una etiqueta y despues crea un post y finalmente verifica que el post se pueda ver en su sitio web| @MartinGalvanCastro |
+| ES004  | Inicio sesión - Crear Etiqueta - Crear Page - Visualizar Contenido | Un usuario administrador hace login, crea una etiqueta y despues crea una paginay finalmente verifica que la pagina se pueda ver en su sitio web| @MartinGalvanCastro |
+| ES005  | Inicio sesión - Programar un post - Validar que se programe correctamente | Un usuario administrador hace login, crea un post y lo programa su publicacion, valida que se programe correctamente | @MartinGalvanCastro |
+| ES006  | Inicio sesión - Programar una page - Validar que se programe correctamente | Un usuario administrador hace login, crea un post y lo programa su publicacion, valida que se programe correctamente | @MartinGalvanCastro |
 | ES007 | Iniciar sesión - crear post - crear etiqueta - asignar etiqueta a post - validar post con etiqueta en admin
 | ES008 | Iniciar sesión - modificar post - validar asignación de etiqueta a post - validar post con etiqueta modificada en admin
 | ES009 | Iniciar sesión - borrar post - validar eliminación de post en admin
