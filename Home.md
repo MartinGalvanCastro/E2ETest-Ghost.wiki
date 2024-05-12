@@ -13,11 +13,11 @@
 | ES009 | Iniciar sesión - borrar post - validar eliminación de post en admin
 | ES010 | Iniciar sesión - crear post - crear etiqueta - asignar etiqueta a post - validar publicación de post con etiqueta como usuario lector de post
 | ES011 | Iniciar sesión - crear post - modificar post - validar post con etiqueta como usuario lector de post
-| ES012 | Iniciar sesión - crear metadata para google - validar que la etiqueta esté bien creada
-| ES013 | Inicio sesión - hacer un sitio privado - visualizar sitio con contraseña
-| ES014 | Inicio sesión - Invitar nuevo personal- visualizar personal administrador
-| ES015 |Inicio sesión - ingreso la información de redes sociales- visualizar que las redes sociales esten bien configuradas
-| ES016 |  Inicio sesión - Modifico el acceso a los post- visualizar que la configuracion quedó aplicada
+| ES012 |  Iniciar sesión, visualiza el dashboard-navegar a metadadata-crear metadata google-validar que la etiqueta esté bien creada|@Sebascerpo|
+| ES013 |  Inicio Sesion- visualizo el dashboard- navego a settings- ingreso en make site private- presiono el boton de activar sitio privado- ingreos la contraseña- guardo la informacion y verifico que este bien guardada|@Sebascerpo|
+| ES014 | Inicio Sesion- visualizo el dashboard- navego a settings- ingreso en make site private-presiono el boton de desactivar sitio privado- guardo la informacion y verifico que este bien guardada|@Sebascerpo|
+| ES015 |Inicio Sesion- visualizo el dashboard- navego a settings-ingreso los links de redes- guardo la informacion|@Sebascerpo|
+| ES016 | Inicio Sesion-visualizo el dashboard-navego a settings- ingreso en access- modifico el acceso a los post- visualizar que la configuracion quedó aplicada|@Sebascerpo|
 | ES017 |  Iniciar sesión - crea un miembro - crea un contenido - cambia el acceso del contenido a solo miembros - valida que el contenido es solo para miembros | Un usuario administrador inicia sesión, ingresa a la sección miembros y crea un miembro, luego se dirige a crear un POST para actualizarlo con cambio de acceso a solo miembros, guarda y valida que solo miembros puedan ver el POST desde el filtro de POSTS. |  @Dafonseca15 
 | ES018 |  Iniciar sesión - crear un miembro - editar miembro - validar cambio en miembro | Un usuario administrador inicia sesión, ingresa a la sección miembros y crea un miembro, luego lo filtra en la sección de miembros e ingresa nuevamente para editarlo, al actualizar se vuelve a la lista de miembros y lo filtra para buscarlo de nuevo y verificar el cambios. |  @Dafonseca15
 | ES019 |  Iniciar sesión - crear un miembro - eliminar miembro - validar que el miembro fue eliminado | Un usuario administrador inicia sesión, ingresa a la sección miembros y crea un miembro, luego se dirige a la lista de miembros para filtrarlo, allí lo selecciona para ingresar a su contenido y dar en la opción de eliminar miembro, al aceptar y confirmar la eliminación se dirige nuevamente a la lista de miembros para ser filtrado y no se encuentre más. |  @Dafonseca15
