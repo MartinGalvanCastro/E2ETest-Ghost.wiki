@@ -1,3 +1,18 @@
+## Funcionalidades:
+1. Crear un Post
+2. Crear un Articulo
+3. Cambiar tema de UI
+4. Crear un Tag
+5. Visualizar un contenido en la pagina
+6. Asignar un tag a un post o articulo
+7. Crear un miembro
+8. Editar un miembro
+9. Eliminar un miembro
+10. Cambiar visibilidad de un contenido
+
+
+## Escenarios:
+
 | ID | Escenario | Descripcion | Autor |
 |----|---------------| ---| ---| 
 | ES001  | Inicio sesión - Cambiar Tema - Crear Post - Visualizar Contenido  | Un usuario administrador hace login, cambia el tema de su interfaz grafica, despues crea un post y finalmente verifica que el post se pueda ver en su sitio web| @MartinGalvanCastro |
