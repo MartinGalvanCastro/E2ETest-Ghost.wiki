@@ -6,4 +6,4 @@ ______
 * [Pros y contras de las herramientas ResembleJS & BackstopJS](pros-contras-resemble-backstop)
 ______
 
-* [Escenarios kank](escenarios)
+* [Escenarios Entrega 7](escenarios-entrega-7)
