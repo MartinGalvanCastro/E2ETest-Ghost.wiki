@@ -2,7 +2,7 @@
 
 | ID | Escenario | Descripcion |
 |----|---------------| ---| 
-| ES001 |  Ingresar en el campo de locksite una contraseña de 5 caracteres, después de habilitar la contraseña| Se habilita la opción de contraseña para el sitio y se crea una contraseña con 5 caracteres, posteriormente se guarda la contraseña |@Sebascerpo
+| ES001 |  Ingresar en el campo de locksite una contraseña de 5 caracteres, después de habilitar la contraseña| Se habilita la opción de contraseña para el sitio y se crea una contraseña con 5 caracteres, posteriormente se guarda la contraseña @Sebascerpo|
 | ES002 | Ingresar en el campo de locksite una contraseña de 65535 caracteres, después de habilitar la contraseña| Se habilita la opción de contraseña para el sitio y se crea una contraseña con 65535 caracteres, lo cual es el limite de caracteres para este campo posteriormente se guarda la contraseña |@Sebascerpo|
 | ES003 | Ingresar en el campo de locksite una contraseña de 0 caracteres, despues de habilitar la contraseña| Se habilita la opción de contraseña para el sitio y se crea una contraseña con 0 caracteres, lo cual hace que la pagina quede publica, sin contraseña |@Sebascerpo|
 | ES004 | Verificar que los campos de Social Accounts, facebook y twitter no contengan caracteres| Se accede al componente de Social Accounts en la sección de settings, posteriormente se ingresa en ambos campos (twitter y facebook) ningun caracter |@Sebascerpo|
